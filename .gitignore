@@ -1,0 +1,7 @@
+# Generated MNIST dataset files
+*.gz
+mnist.pkl
+
+# Python cache files
+__pycache__/
+*.py[cod]
